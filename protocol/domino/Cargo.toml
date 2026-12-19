@@ -1,0 +1,12 @@
+[package]
+name = "domino-core"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[lib]
+path = "identity.rs"
+
+[dependencies]
+ed25519-dalek = "=2.2.0"
+rand_core = { version = "=0.6.4", features = ["getrandom"] }

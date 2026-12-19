@@ -1,0 +1,16 @@
+[package]
+name = "domino-windows-vault"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+ed25519-dalek = "=2.2.0"
+rand_core = { version = "=0.6.4", features = ["getrandom"] }
+zeroize = "=1.8.2"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "=0.61.2", features = [
+    "Win32_Foundation",
+    "Win32_Security_Cryptography"
+] }

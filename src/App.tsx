@@ -1,4 +1,7 @@
 import { useState } from "react";
+import StudentAccess from "./features/student/StudentAccess";
+import LecturerBuilder from "./features/lecturer/LecturerBuilder";
+import { createDraft } from "./core/exam-builder";
 import "./App.css";
 
 type View = "welcome" | "student" | "lecturer";
@@ -42,6 +45,7 @@ const editions = [
 
 function App() {
   const [view, setView] = useState<View>("welcome");
+  const [draft, setDraft] = useState(createDraft);
 
   const navigation = [
     { id: "welcome" as const, label: "Welcome", icon: "home" },
@@ -138,26 +142,14 @@ function App() {
                   : "Examination administration workspace"}
               </p>
 
-              <div className="empty-state">
-                <Icon name="file" />
-                <h2>
-                  {view === "student"
-                    ? "No examination loaded"
-                    : "No examinations available"}
-                </h2>
-
-                <p>
-                  {view === "student"
-                    ? "Examination package loading is not yet available."
-                    : "Examination creation is not yet available."}
-                </p>
-
-                <button className="primary-button" disabled>
-                  {view === "student"
-                    ? "Open examination"
-                    : "Create examination"}
-                </button>
-              </div>
+              {view === "student" ? (
+                <StudentAccess />
+              ) : (
+                <LecturerBuilder
+                  draft={draft}
+                  onChange={setDraft}
+                />
+              )}
             </div>
           )}
         </main>

@@ -104,7 +104,6 @@ nav {
 
 .nav-item.selected {
   background: var(--selection);
-  border-left-color: #e5e5e5;
 }
 
 .sidebar-footer {
@@ -295,4 +294,65 @@ h2 {
   .workspace {
     padding: 30px 24px;
   }
+}
+/* Red Shift semantic feedback system */
+
+:root {
+  --warning: #facc15;
+  --validation: #fb923c;
+  --error: #f87171;
+
+  --warning-border: #645526;
+  --validation-border: #714b32;
+  --error-border: #753d3d;
+}
+
+.package-notice.notice-warning {
+  border: 1px solid var(--warning-border);
+}
+
+.package-notice.notice-warning > strong {
+  color: var(--warning);
+}
+
+.package-notice.notice-validation {
+  border: 1px solid var(--validation-border);
+}
+
+.package-notice.notice-validation > strong {
+  color: var(--validation);
+}
+
+.package-notice.notice-error {
+  border: 1px solid var(--error-border);
+}
+
+.package-notice.notice-error > strong {
+  color: var(--error);
+}
+
+.package-notice.notice-neutral {
+  border: 1px solid var(--border);
+}
+
+.package-notice > strong {
+  display: block;
+  font-weight: 600;
+}
+
+.package-notice p {
+  overflow-wrap: anywhere;
+}
+
+.lecturer-builder [aria-invalid="true"] {
+  border-color: var(--validation);
+}
+
+.lecturer-builder [aria-invalid="true"]:focus-visible {
+  outline-color: var(--validation);
+}
+
+.required-label {
+  color: var(--muted);
+  font-size: 12px;
 }

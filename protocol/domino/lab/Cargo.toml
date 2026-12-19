@@ -1,0 +1,13 @@
+[package]
+name = "domino-protocol-lab"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+domino-core = { path = ".." }
+aes-gcm = "=0.10.3"
+sha2 = "=0.10.9"
+ed25519-dalek = "=2.2.0"
+rand_core = { version = "=0.6.4", features = ["getrandom"] }
+zeroize = "=1.8.2"

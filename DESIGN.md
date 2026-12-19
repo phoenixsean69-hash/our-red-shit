@@ -74,3 +74,22 @@ Reject generic AI-generated layouts.
 
 These project rules override conflicting external
 website-oriented design recommendations.
+
+## Semantic feedback colours
+
+The interface remains monochromatic except for meaningful feedback.
+
+Warning: #FACC15
+Validation error: #FB923C
+Operational or critical error: #F87171
+Successful and informational messages: neutral.
+
+Never use decorative left-edge accent borders.
+Use uniform thin borders around notifications.
+Use background selection for active navigation and questions.
+Ordinary layout separators and keyboard focus outlines are permitted.
+Always accompany semantic colour with explanatory text.
+
+Validation must identify the specific invalid field.
+Where possible, select the affected question and focus its input.
+Never silently accept incomplete examination questions.

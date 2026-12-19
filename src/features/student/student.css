@@ -1,0 +1,127 @@
+.student-access {
+  max-width: 760px;
+}
+
+.access-progress {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0;
+  margin-bottom: 22px;
+  border-bottom: 1px solid var(--border);
+}
+
+.access-progress span {
+  padding: 12px 15px;
+  color: var(--muted);
+  font-size: 12px;
+  border-bottom: 2px solid transparent;
+}
+
+.access-progress span[aria-current="step"] {
+  color: var(--text);
+  border-bottom-color: var(--text);
+  background: var(--panel);
+}
+
+.package-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+}
+
+.package-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  overflow-wrap: anywhere;
+}
+
+.package-heading svg {
+  flex-shrink: 0;
+  color: var(--muted);
+}
+
+.package-heading strong {
+  font-size: 14px;
+}
+
+.package-heading p,
+.package-notice p,
+.access-footer p {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.package-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.rs-button {
+  min-height: 34px;
+  padding: 7px 16px;
+  border: 1px solid var(--border);
+  border-radius: 2px;
+  background: var(--panel);
+  color: var(--text);
+  font-weight: 500;
+}
+
+.rs-button:hover:not(:disabled) {
+  background: var(--hover);
+}
+
+.rs-button.rs-primary {
+  color: var(--editor);
+  background: #e5e5e5;
+  border-color: #e5e5e5;
+}
+
+.rs-button.rs-primary:hover:not(:disabled) {
+  background: #ffffff;
+}
+
+.exam-details {
+  margin-top: 24px;
+}
+
+.exam-details dl {
+  display: grid;
+  grid-template-columns: 155px minmax(0, 1fr);
+  border-top: 1px solid var(--border);
+  margin: 0;
+}
+
+.exam-details dt,
+.exam-details dd {
+  margin: 0;
+  padding: 11px 8px;
+  border-bottom: 1px solid var(--border);
+  overflow-wrap: anywhere;
+}
+
+.exam-details dt {
+  color: var(--muted);
+}
+
+.package-notice {
+  padding: 14px 16px;
+  margin-top: 16px;
+  border: 1px solid var(--border);
+  background: var(--panel);
+}
+
+.access-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
